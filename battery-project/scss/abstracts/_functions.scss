@@ -1,0 +1,4 @@
+
+@function calc-height($level) {
+  @return $bar-height * $level;
+}

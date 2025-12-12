@@ -1,0 +1,37 @@
+body {
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.battery {
+  display: flex;
+  gap: 10px;
+  align-items: flex-end;
+}
+
+.battery__bar {
+  width: 20px;
+}
+.battery__bar--1 {
+  height: 50px;
+  background-color: red;
+}
+.battery__bar--2 {
+  height: 100px;
+  background-color: red;
+}
+.battery__bar--3 {
+  height: 150px;
+  background-color: green;
+}
+.battery__bar--4 {
+  height: 200px;
+  background-color: green;
+}
+.battery__bar--5 {
+  height: 250px;
+  background-color: green;
+}/*# sourceMappingURL=main.css.map */

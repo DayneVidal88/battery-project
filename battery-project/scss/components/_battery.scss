@@ -1,0 +1,16 @@
+.battery {
+  display: flex;
+  gap: 10px;
+  align-items: flex-end; // barras alineadas abajo
+}
+
+.battery__bar {
+  width: $bar-width;
+
+  @for $i from 1 through 5 {
+    &--#{$i} {
+      height: calc-height($i);
+      @include set-color($i);
+    }
+  }
+}
